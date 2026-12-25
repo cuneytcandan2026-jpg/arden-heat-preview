@@ -1,0 +1,11 @@
+{
+  "name": "Arden Heat",
+  "short_name": "Arden Heat",
+  "start_url": "/arden-heat-preview/",
+  "icons": [
+    { "src": "/arden-heat-preview/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/arden-heat-preview/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}
